@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # TripLedger
 
 ### Plan trips. Track shared expenses. Settle up with confidence.
@@ -123,6 +123,4 @@ this GitHub repository and describe the problem or suggestion.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
-**TripLedger --- make shared trip expenses simpler.**
-:::
+
