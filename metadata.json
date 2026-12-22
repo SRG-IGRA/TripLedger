@@ -1,0 +1,6 @@
+{
+  "name": "TripLedger",
+  "description": "Smart group trip expense tracker with settlement, category analytics, and daily breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
