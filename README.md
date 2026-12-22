@@ -7,8 +7,8 @@
 travellers.**
 
 [Download Android
-APK](https://github.com/YOUR_GITHUB_USERNAME/TripLedger/releases/latest)
-· [View Source Code](https://github.com/YOUR_GITHUB_USERNAME/TripLedger)
+APK](https://github.com/SRG-IGRA/TripLedger/releases/download/v1.0.0/TripLedger.apk)
+· 
 :::
 
 ------------------------------------------------------------------------
